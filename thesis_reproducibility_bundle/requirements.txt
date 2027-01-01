@@ -84,7 +84,7 @@ psutil==5.9.8
 py-aiger==6.2.3
 py-aiger-cnf==5.0.8
 pyaml==25.1.0
-pyasn1==0.6.1
+pyasn1==0.6.5
 pyasn1_modules==0.4.2
 pybind11==2.13.6
 Pygments==2.19.2
