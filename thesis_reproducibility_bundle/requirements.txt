@@ -95,7 +95,7 @@ pyrsistent==0.19.3
 python-dateutil==2.9.0.post0
 python-sat==1.8.dev16
 PyYAML==6.0.2
-ray==2.3.1
+ray==2.57.0
 referencing==0.36.2
 requests==2.32.3
 requests-oauthlib==2.0.0
